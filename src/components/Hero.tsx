@@ -218,7 +218,7 @@ const Hero: React.FC = () => {
         <motion.div
           initial={{ opacity: 0, scale: 0.7, y: 30 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
-          transition={{ duration: 1.2, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 1.2, delay: 0.5, ease: "easeOut" }}
         >
           <h1 className="font-vibes text-8xl md:text-[10rem] lg:text-[12rem] gold-text leading-none text-shadow-gold">
             {couple.initials}

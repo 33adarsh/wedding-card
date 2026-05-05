@@ -35,7 +35,7 @@ const Info: React.FC = () => {
   const fadeUp = (i: number) => ({
     initial: { opacity: 0, y: 40 },
     animate: inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 40 },
-    transition: { duration: 0.8, delay: i * 0.15, ease: [0.16, 1, 0.3, 1] as [number,number,number,number] },
+    transition: { duration: 0.8, delay: i * 0.15, ease: "easeOut" as const },
   });
 
   return (

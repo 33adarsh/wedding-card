@@ -1,5 +1,5 @@
 import React, { useRef } from "react";
-import { motion, useInView } from "framer-motion";
+import { motion, useInView, type Variants } from "framer-motion";
 import { weddingData } from "../data/weddingData";
 
 const ElephantSVG: React.FC<{ flip?: boolean; className?: string }> = ({ flip = false, className = "" }) => (
@@ -37,9 +37,9 @@ const Couple: React.FC = () => {
   const inView = useInView(ref, { once: true, margin: "-100px" });
   const couple = weddingData.couple;
 
-  const fadeUp = {
+  const fadeUp: Variants = {
     hidden: { opacity: 0, y: 40 },
-    visible: (i: number) => ({ opacity: 1, y: 0, transition: { duration: 0.8, delay: i * 0.15, ease: [0.16,1,0.3,1] } }),
+    visible: (i: number) => ({ opacity: 1, y: 0, transition: { duration: 0.8, delay: i * 0.15, ease: "easeOut" } }),
   };
 
   return (
